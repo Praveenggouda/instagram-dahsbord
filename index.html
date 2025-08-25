@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet " href="style.css">
+    <title>Instagram Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fab fa-instagram"></i>
+                <span>Instagram Dashboard</span>
+            </div>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </header>
+
+        <div class="dashboard">
+            <div class="card">
+                <h2>Profile Overview</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-value">1,247</div>
+                        <div class="stat-label">Followers</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">589</div>
+                        <div class="stat-label">Following</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">87</div>
+                        <div class="stat-label">Posts</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Engagement Rate</h2>
+                <div class="chart-container">
+                    <canvas id="engagementChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <h2>Recent Posts</h2>
+        <div class="posts-grid" id="postsGrid">
+            <!-- Posts will be loaded here -->
+        </div>
+
+        <h2 style="margin-top: 30px;">Dashboard Widgets</h2>
+        <div class="widgets-container" id="widgetsContainer">
+            <div class="widget" draggable="true">
+                <div class="widget-header">
+                    <div class="widget-title">Follower Growth</div>
+                    <i class="fas fa-grip-lines"></i>
+                </div>
+                <div class="widget-content">
+                    <canvas id="followerChart"></canvas>
+                </div>
+            </div>
+            <div class="widget" draggable="true">
+                <div class="widget-header">
+                    <div class="widget-title">Post Performance</div>
+                    <i class="fas fa-grip-lines"></i>
+                </div>
+                <div class="widget-content">
+                    <canvas id="performanceChart"></canvas>
+                </div>
+            </div>
+            <div class="widget" draggable="true">
+                <div class="widget-header">
+                    <div class="widget-title">Audience Demographics</div>
+                    <i class="fas fa-grip-lines"></i>
+                </div>
+                <div class="widget-content">
+                    <canvas id="demographicsChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav">
+        <div class="nav-items">
+            <a href="#" class="nav-item active">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-search"></i>
+                <span>Search</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-plus-square"></i>
+                <span>Create</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-heart"></i>
+                <span>Activity</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-user"></i>
+                <span>Profile</span>
+            </a>
+        </div>
+    </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
